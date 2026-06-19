@@ -100,20 +100,20 @@ export default function HomePage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
               <div className="rounded-lg shadow-md overflow-hidden">
                 <Image
-                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/ChatGPT%20Image%202026%E5%B9%B44%E6%9C%8826%E6%97%A5%2011_55_29-9gUBZLOqt0sapBiT7eM3UbQsBLn72o.png"
-                  alt="会津山塩野菜たっぷりアスパラタンメン"
+                  src="/images/aizu-yamashio-hiyashi-chuka.jpg"
+                  alt="会津山塩冷やし中華"
                   width={600}
                   height={600}
                   className="w-full h-auto"
                 />
               </div>
               <div>
-                <p className="text-stone-500 text-sm mb-2">春季限定</p>
+                <p className="text-stone-500 text-sm mb-2">夏季限定</p>
                 <h3 className="text-2xl font-bold text-stone-800 mb-3">
-                  会津山塩野菜たっぷり<br />アスパラタンメン
+                  会津山塩冷やし中華
                 </h3>
                 <p className="text-stone-600 leading-relaxed mb-4">
-                  こんにちは。会津食のブランド館です。毎年大好評の「会津山塩野菜たっぷりアスパラタンメン」、今年もスタートしました！会津産グリーンアスパラの甘みとシャキシャキ感、たっぷり野菜の旨み、会津山塩のまろやかな塩味が溶け合う春だけの一杯です。道の駅あいづ 湯川・会津坂下にお越しの際は、ぜひご賞味ください。
+                  こんにちは。会津食のブランド館です。今年も夏の定番「会津山塩冷やし中華」がスタートしました！酸味を極限まで抑えたまろやかなホワイトダレは、普通の冷やし中華が苦手な方にもおすすめの新感覚の味わい。希少な会津山塩の旨みと、たっぷり具材の満足感で、暑い日でもさっぱりお召し上がりいただけます。道の駅あいづ 湯川・会津坂下にお越しの際は、ぜひご賞味ください。
                 </p>
                 <p className="text-2xl font-bold text-stone-800">930円</p>
               </div>

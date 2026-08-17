@@ -33,9 +33,10 @@ export const metadata: Metadata = {
     images: [
       {
         url: `${siteUrl}/images/ogp-image.jpeg`, // 絶対パスで指定
-        width: 1200,
-        height: 630,
+        width: 1417,
+        height: 717,
         alt: "会津三大ラーメン",
+        type: "image/jpeg",
       },
     ],
     locale: "ja_JP",
@@ -43,9 +44,18 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@Aizu_Brand_Kan",
+    creator: "@Aizu_Brand_Kan",
     title: ogpTitle,
     description: ogpDescription,
-    images: [`${siteUrl}/images/ogp-image.jpeg`], // 絶対パスで指定
+    images: [
+      {
+        url: `${siteUrl}/images/ogp-image.jpeg`,
+        alt: "会津三大ラーメン",
+        width: 1417,
+        height: 717,
+      },
+    ],
   },
   alternates: {
     canonical: siteUrl,

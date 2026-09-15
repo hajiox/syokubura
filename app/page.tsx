@@ -108,14 +108,13 @@ export default function HomePage() {
                 />
               </div>
               <div>
-                <p className="text-stone-500 text-sm mb-2">夏季限定</p>
+                <p className="text-stone-500 text-sm mb-2">今季の提供は終了しました</p>
                 <h3 className="text-2xl font-bold text-stone-800 mb-3">
                   会津山塩冷やし中華
                 </h3>
                 <p className="text-stone-600 leading-relaxed mb-4">
-                  こんにちは。会津食のブランド館です。今年も夏の定番「会津山塩冷やし中華」がスタートしました！酸味を極限まで抑えたまろやかなホワイトダレは、普通の冷やし中華が苦手な方にもおすすめの新感覚の味わい。希少な会津山塩の旨みと、たっぷり具材の満足感で、暑い日でもさっぱりお召し上がりいただけます。道の駅あいづ 湯川・会津坂下にお越しの際は、ぜひご賞味ください。
+                  「会津山塩冷やし中華」と「冷たい喜多方ラーメン」は、今季の提供を終了しました。ご利用いただき、ありがとうございました。
                 </p>
-                <p className="text-2xl font-bold text-stone-800">930円</p>
               </div>
             </div>
           </div>

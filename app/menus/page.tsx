@@ -262,27 +262,11 @@ export default function MenusPage() {
               <Card className="border-stone-200">
                 <CardContent className="p-6">
                   <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
-                    <Image src="/images/hiyashi-chuka.jpeg" alt="会津山塩冷やし中華" fill className="object-cover" />
+                    <Image src="/images/karaage-teishoku.jpeg" alt="唐揚げ定食" fill className="object-cover" />
                   </div>
-                  <h3 className="text-lg font-bold text-stone-800 mb-2">会津山塩冷やし中華</h3>
-                </CardContent>
-              </Card>
-
-              <Card className="border-stone-200">
-                <CardContent className="p-6">
-                  <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
-                    <Image src="/images/cold-kitakata.jpeg" alt="冷たい喜多方ラーメン" fill className="object-cover" />
-                  </div>
-                  <h3 className="text-lg font-bold text-stone-800 mb-2">冷たい喜多方ラーメン</h3>
-                </CardContent>
-              </Card>
-
-              <Card className="border-stone-200">
-                <CardContent className="p-6">
-                  <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
-                    <Image src="/images/aspara-tanmen-menu.jpeg" alt="アスパラタンメン" fill className="object-cover" />
-                  </div>
-                  <h3 className="text-lg font-bold text-stone-800 mb-2">アスパラタンメン</h3>
+                  <h3 className="text-lg font-bold text-stone-800 mb-2">唐揚げ定食</h3>
+                  <p className="text-amber-700 font-bold text-lg">税込1,090円</p>
+                  <p className="text-stone-600 mt-1">ご飯大盛無料</p>
                 </CardContent>
               </Card>
 
@@ -290,13 +274,15 @@ export default function MenusPage() {
                 <CardContent className="p-6">
                   <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
                     <Image
-                      src="/images/peanut-tantanmen.jpeg"
-                      alt="会津ピーナッツ担々麺"
+                      src="/images/motsu-itame-teishoku.jpeg"
+                      alt="モツ炒め定食"
                       fill
                       className="object-cover"
                     />
                   </div>
-                  <h3 className="text-lg font-bold text-stone-800 mb-2">会津ピーナッツ担々麺</h3>
+                  <h3 className="text-lg font-bold text-stone-800 mb-2">モツ炒め定食</h3>
+                  <p className="text-amber-700 font-bold text-lg">税込1,090円</p>
+                  <p className="text-stone-600 mt-1">ご飯大盛無料</p>
                 </CardContent>
               </Card>
             </div>

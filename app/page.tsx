@@ -93,28 +93,38 @@ export default function HomePage() {
       <section className="py-12 bg-stone-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-8">
-            <h2 className="text-3xl font-bold text-stone-800 mb-4">季節メニュー</h2>
+            <h2 className="text-3xl font-bold text-stone-800 mb-4">冬のおすすめ定食</h2>
+            <p className="text-stone-600">ご飯大盛無料。各税込1,090円です。</p>
           </div>
 
-          <div className="max-w-4xl mx-auto">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-              <div className="rounded-lg shadow-md overflow-hidden">
-                <Image
-                  src="/images/aizu-yamashio-hiyashi-chuka.jpg"
-                  alt="会津山塩冷やし中華"
-                  width={600}
-                  height={600}
-                  className="w-full h-auto"
-                />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <div className="bg-white rounded-lg shadow-md overflow-hidden">
+              <Image
+                src="/images/karaage-teishoku.jpeg"
+                alt="唐揚げ定食"
+                width={600}
+                height={800}
+                className="w-full h-auto"
+              />
+              <div className="p-6">
+                <h3 className="text-2xl font-bold text-stone-800 mb-2">唐揚げ定食</h3>
+                <p className="text-amber-700 text-xl font-bold">税込1,090円</p>
+                <p className="text-stone-600 mt-2">ご飯大盛無料</p>
               </div>
-              <div>
-                <p className="text-stone-500 text-sm mb-2">今季の提供は終了しました</p>
-                <h3 className="text-2xl font-bold text-stone-800 mb-3">
-                  会津山塩冷やし中華
-                </h3>
-                <p className="text-stone-600 leading-relaxed mb-4">
-                  「会津山塩冷やし中華」と「冷たい喜多方ラーメン」は、今季の提供を終了しました。ご利用いただき、ありがとうございました。
-                </p>
+            </div>
+
+            <div className="bg-white rounded-lg shadow-md overflow-hidden">
+              <Image
+                src="/images/motsu-itame-teishoku.jpeg"
+                alt="モツ炒め定食"
+                width={600}
+                height={800}
+                className="w-full h-auto"
+              />
+              <div className="p-6">
+                <h3 className="text-2xl font-bold text-stone-800 mb-2">モツ炒め定食</h3>
+                <p className="text-amber-700 text-xl font-bold">税込1,090円</p>
+                <p className="text-stone-600 mt-2">ご飯大盛無料</p>
               </div>
             </div>
           </div>
@@ -150,15 +160,6 @@ export default function HomePage() {
               <Image
                 src="/images/ramen-mini-katsudon.jpeg"
                 alt="ラーメンとミニカツ丼のセット"
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-500"
-              />
-            </div>
-
-            <div className="relative h-56 overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-all duration-300">
-              <Image
-                src="/images/tantanmen.jpeg"
-                alt="担々麺"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-500"
               />

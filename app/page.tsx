@@ -101,13 +101,13 @@ export default function HomePage() {
             <div className="bg-white rounded-lg shadow-md overflow-hidden">
               <Image
                 src="/images/karaage-teishoku.jpeg"
-                alt="唐揚げ定食"
+                alt="デカ盛り唐揚げ定食"
                 width={600}
                 height={800}
                 className="w-full h-auto"
               />
               <div className="p-6">
-                <h3 className="text-2xl font-bold text-stone-800 mb-2">唐揚げ定食</h3>
+                <h3 className="text-2xl font-bold text-stone-800 mb-2">デカ盛り唐揚げ定食</h3>
                 <p className="text-amber-700 text-xl font-bold">税込1,090円</p>
                 <p className="text-stone-600 mt-2">ご飯大盛無料</p>
               </div>
@@ -116,13 +116,13 @@ export default function HomePage() {
             <div className="bg-white rounded-lg shadow-md overflow-hidden">
               <Image
                 src="/images/motsu-itame-teishoku.jpeg"
-                alt="モツ炒め定食"
+                alt="デカ盛りモツ炒め定食"
                 width={600}
                 height={800}
                 className="w-full h-auto"
               />
               <div className="p-6">
-                <h3 className="text-2xl font-bold text-stone-800 mb-2">モツ炒め定食</h3>
+                <h3 className="text-2xl font-bold text-stone-800 mb-2">デカ盛りモツ炒め定食</h3>
                 <p className="text-amber-700 text-xl font-bold">税込1,090円</p>
                 <p className="text-stone-600 mt-2">ご飯大盛無料</p>
               </div>

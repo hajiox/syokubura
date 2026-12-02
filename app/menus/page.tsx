@@ -81,7 +81,7 @@ export default function MenusPage() {
                     />
                   </div>
                   <h3 className="text-xl font-bold text-stone-800 mb-2">喜多方チャーシューメン</h3>
-                  <p className="text-amber-700 font-bold text-lg">¥1,030</p>
+                  <p className="text-amber-700 font-bold text-lg">¥1,080</p>
                 </CardContent>
               </Card>
 
@@ -96,7 +96,7 @@ export default function MenusPage() {
                     />
                   </div>
                   <h3 className="text-xl font-bold text-stone-800 mb-2">会津山塩チャーシューメン</h3>
-                  <p className="text-amber-700 font-bold text-lg">¥1,130</p>
+                  <p className="text-amber-700 font-bold text-lg">¥1,180</p>
                 </CardContent>
               </Card>
 
@@ -111,7 +111,7 @@ export default function MenusPage() {
                     />
                   </div>
                   <h3 className="text-xl font-bold text-stone-800 mb-2">西会津味噌チャーシューメン</h3>
-                  <p className="text-amber-700 font-bold text-lg">¥1,130</p>
+                  <p className="text-amber-700 font-bold text-lg">¥1,180</p>
                 </CardContent>
               </Card>
             </div>
@@ -190,7 +190,7 @@ export default function MenusPage() {
                     <span className="text-stone-500">会津カレーライス画像</span>
                   </div>
                   <h3 className="text-lg font-bold text-stone-800 mb-2">会津カレーライス</h3>
-                  <p className="text-amber-700 font-bold text-lg">¥750</p>
+                  <p className="text-amber-700 font-bold text-lg">¥780</p>
                 </CardContent>
               </Card>
 
@@ -200,7 +200,7 @@ export default function MenusPage() {
                     <span className="text-stone-500">チーズカレーライス画像</span>
                   </div>
                   <h3 className="text-lg font-bold text-stone-800 mb-2">チーズカレーライス</h3>
-                  <p className="text-amber-700 font-bold text-lg">¥850</p>
+                  <p className="text-amber-700 font-bold text-lg">¥880</p>
                 </CardContent>
               </Card>
 
@@ -215,7 +215,7 @@ export default function MenusPage() {
                     />
                   </div>
                   <h3 className="text-lg font-bold text-stone-800 mb-2">ハンバーグカレーライス</h3>
-                  <p className="text-amber-700 font-bold text-lg">¥950</p>
+                  <p className="text-amber-700 font-bold text-lg">¥1,080</p>
                 </CardContent>
               </Card>
 
@@ -225,7 +225,7 @@ export default function MenusPage() {
                     <Image src="/images/katsu-curry.jpeg" alt="カツカレーライス" fill className="object-cover" />
                   </div>
                   <h3 className="text-lg font-bold text-stone-800 mb-2">カツカレーライス</h3>
-                  <p className="text-amber-700 font-bold text-lg">¥1,100</p>
+                  <p className="text-amber-700 font-bold text-lg">¥1,180</p>
                 </CardContent>
               </Card>
             </div>

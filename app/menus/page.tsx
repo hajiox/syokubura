@@ -139,10 +139,15 @@ export default function MenusPage() {
 
               <Card className="border-stone-200">
                 <CardContent className="p-6">
-                  <div className="relative h-48 mb-4 rounded-lg overflow-hidden bg-stone-200 flex items-center justify-center">
-                    <span className="text-stone-500">タルタルソースカツ丼画像</span>
+                  <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
+                    <Image
+                      src="/images/sauce-katsudon-set.jpeg"
+                      alt="ソースカツ丼&しじみ汁セット"
+                      fill
+                      className="object-cover"
+                    />
                   </div>
-                  <h3 className="text-lg font-bold text-stone-800 mb-2">タルタルソースカツ丼&味噌汁セット</h3>
+                  <h3 className="text-lg font-bold text-stone-800 mb-2">ソースカツ丼&しじみ汁セット</h3>
                   <p className="text-amber-700 font-bold text-lg">¥1,100</p>
                 </CardContent>
               </Card>
@@ -235,13 +240,15 @@ export default function MenusPage() {
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-stone-800 mb-8 text-center">季節限定メニュー</h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <Card className="border-stone-200">
                 <CardContent className="p-6">
                   <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
                     <Image src="/images/karaage-teishoku.jpeg" alt="デカ盛り唐揚げ定食" fill className="object-cover" />
                   </div>
                   <h3 className="text-lg font-bold text-stone-800 mb-2">デカ盛り唐揚げ定食</h3>
+                  <p className="text-amber-700 font-bold text-lg">税込1,090円</p>
+                  <p className="text-stone-600 mt-1">ご飯大盛無料</p>
                 </CardContent>
               </Card>
 
@@ -256,31 +263,6 @@ export default function MenusPage() {
                     />
                   </div>
                   <h3 className="text-lg font-bold text-stone-800 mb-2">デカ盛りモツ炒め定食</h3>
-                </CardContent>
-              </Card>
-
-              <Card className="border-stone-200">
-                <CardContent className="p-6">
-                  <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
-                    <Image src="/images/karaage-teishoku.jpeg" alt="唐揚げ定食" fill className="object-cover" />
-                  </div>
-                  <h3 className="text-lg font-bold text-stone-800 mb-2">唐揚げ定食</h3>
-                  <p className="text-amber-700 font-bold text-lg">税込1,090円</p>
-                  <p className="text-stone-600 mt-1">ご飯大盛無料</p>
-                </CardContent>
-              </Card>
-
-              <Card className="border-stone-200">
-                <CardContent className="p-6">
-                  <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
-                    <Image
-                      src="/images/motsu-itame-teishoku.jpeg"
-                      alt="モツ炒め定食"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
-                  <h3 className="text-lg font-bold text-stone-800 mb-2">モツ炒め定食</h3>
                   <p className="text-amber-700 font-bold text-lg">税込1,090円</p>
                   <p className="text-stone-600 mt-1">ご飯大盛無料</p>
                 </CardContent>

@@ -139,15 +139,8 @@ export default function MenusPage() {
 
               <Card className="border-stone-200">
                 <CardContent className="p-6">
-                  <div className="relative h-48 mb-4 rounded-lg overflow-hidden">
-                    <Image
-                      src="/images/sauce-katsudon-set.jpeg"
-                      alt="ソースカツ丼&しじみ汁セット"
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
                   <h3 className="text-lg font-bold text-stone-800 mb-2">ソースカツ丼&しじみ汁セット</h3>
+                  <p className="text-stone-600 mb-2">ソースカツ丼にしじみ汁を付けたセットです。</p>
                   <p className="text-amber-700 font-bold text-lg">¥1,100</p>
                 </CardContent>
               </Card>

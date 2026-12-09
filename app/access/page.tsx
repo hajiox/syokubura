@@ -6,7 +6,7 @@ import Image from "next/image"
 export const metadata: Metadata = {
   title: "アクセス",
   description:
-    "会津食のブランド館へのアクセス方法。道の駅あいづ湯川・会津坂下内フードコート。福島県河沼郡会津坂下町大字片門字太子堂丁73-1。営業時間10:00-16:00。お車、電車、バスでのアクセス方法をご案内。",
+    "会津食のブランド館へのアクセス方法。道の駅あいづ湯川・会津坂下内フードコート。福島県河沼郡湯川村大字佐野目字五丁ノ目78-1。営業時間10:00-16:00。お車、電車、バスでのアクセス方法をご案内。",
   openGraph: {
     title: "アクセス | 会津食のブランド館",
     description:
@@ -49,7 +49,7 @@ export default function AccessPage() {
                       <p className="text-lg">
                         <span className="font-medium">〒969-3555</span>
                       </p>
-                      <p className="text-lg">福島県河沼郡会津坂下町大字片門字太子堂丁73-1</p>
+                      <p className="text-lg">福島県河沼郡湯川村大字佐野目字五丁ノ目78-1</p>
 
                       <div className="pt-4">
                         <p className="text-lg font-medium text-stone-800">10:00 - 16:00</p>

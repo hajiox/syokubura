@@ -86,7 +86,7 @@ export default function RootLayout({
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
           <Suspense fallback={<div>Loading...</div>}>{children}</Suspense>
         </ThemeProvider>
-      </body>
+      <script src="/official-shop.js" defer /></body>
     </html>
   )
 }

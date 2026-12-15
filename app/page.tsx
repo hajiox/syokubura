@@ -213,6 +213,19 @@ export default function HomePage() {
         </div>
       </section>
 
+      <a
+        href="https://www.aizubrandhall.com/"
+        target="_blank"
+        rel="noopener"
+        data-shop-position="purchase"
+        style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16, maxWidth: 850, margin: "16px auto 24px", padding: "15px 20px", borderRadius: 12, background: "#00634c", color: "#fff", lineHeight: 1.55, textAlign: "left", textDecoration: "none" }}
+      >
+        <span>
+          <strong style={{ display: "block", color: "#fff", fontSize: 17 }}>公式オンラインショップで見る</strong>
+          <span style={{ display: "block", color: "#effff9", fontSize: 14 }}>会津の味をご自宅で　ラーメン・チャーシューなどのお取り寄せ</span>
+        </span>
+        <span aria-hidden="true" style={{ fontSize: 23 }}>→</span>
+      </a>
       <Footer />
     </div>
   )

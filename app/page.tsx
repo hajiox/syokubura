@@ -44,23 +44,24 @@ export default function HomePage() {
 
           <a
             href="/nishiaizumiso"
-            className="mt-6 flex items-center gap-4 sm:gap-8 rounded-lg bg-[#1c1410] px-5 sm:px-10 py-4 text-white shadow-lg hover:shadow-xl transition-shadow duration-300"
+            className="mt-6 block overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300"
           >
-            <Image
-              src="/nishiaizumiso/img/trophy.webp"
-              alt=""
-              width={293}
-              height={1500}
-              className="h-28 sm:h-32 w-auto shrink-0"
-            />
-            <span className="min-w-0 flex-1">
-              <span className="block text-sm sm:text-lg font-bold">福島のうまいもんNo.1決定戦</span>
-              <span className="block text-3xl sm:text-5xl font-black leading-tight text-[#e8a733]">二連覇</span>
-              <span className="mt-1 block text-base sm:text-xl font-bold">西会津味噌ラーメンとは</span>
-            </span>
-            <span aria-hidden="true" className="shrink-0 text-2xl sm:text-3xl">
-              →
-            </span>
+            <picture>
+              <source
+                media="(min-width: 640px)"
+                srcSet="/images/nishiaizu-miso-banner-pc.webp"
+                width={2400}
+                height={800}
+              />
+              <img
+                src="/images/nishiaizu-miso-banner-sp.webp"
+                alt="福島のうまいもんNo.1決定戦 二連覇 西会津味噌ラーメン くわしく見る"
+                width={1080}
+                height={1080}
+                loading="lazy"
+                className="w-full h-auto hover:scale-105 transition-transform duration-300"
+              />
+            </picture>
           </a>
         </div>
       </section>

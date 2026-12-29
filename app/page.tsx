@@ -49,15 +49,15 @@ export default function HomePage() {
             <picture>
               <source
                 media="(min-width: 640px)"
-                srcSet="/images/nishiaizu-miso-banner-pc.webp"
+                srcSet="/images/nishiaizu-miso-strip-pc.webp"
                 width={2400}
-                height={800}
+                height={400}
               />
               <img
-                src="/images/nishiaizu-miso-banner-sp.webp"
+                src="/images/nishiaizu-miso-strip-sp.webp"
                 alt="福島のうまいもんNo.1決定戦 二連覇 西会津味噌ラーメン くわしく見る"
                 width={1080}
-                height={1080}
+                height={432}
                 loading="lazy"
                 className="w-full h-auto hover:scale-105 transition-transform duration-300"
               />

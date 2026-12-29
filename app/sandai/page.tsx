@@ -180,6 +180,12 @@ export default function SandaiPage() {
                 <p className="text-stone-600 text-sm leading-relaxed">
                   ミネラル野菜の里として知られる西会津町。ここで生まれた味噌ラーメンはズバリ「野菜を最高に美味しく食べられるラーメン」会津の濃厚な味噌と野菜の旨み甘みが最高に美味しいスープを生み出しました。グルメグランプリ「福島うまいものNO1決定戦」にて第2回、第3回大会を連覇した間違いのない味を是非お楽しみ下さい。
                 </p>
+                <a
+                  href="/nishiaizumiso"
+                  className="mt-6 block rounded-lg bg-red-800 px-4 py-3 text-center font-bold text-white hover:bg-red-900 transition-colors"
+                >
+                  西会津味噌ラーメンをもっと知る <span aria-hidden="true">→</span>
+                </a>
               </CardContent>
             </Card>
           </div>

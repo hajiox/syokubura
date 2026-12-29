@@ -41,6 +41,27 @@ export default function HomePage() {
               />
             </div>
           </Link>
+
+          <a
+            href="/nishiaizumiso"
+            className="mt-6 flex items-center gap-4 sm:gap-8 rounded-lg bg-[#1c1410] px-5 sm:px-10 py-4 text-white shadow-lg hover:shadow-xl transition-shadow duration-300"
+          >
+            <Image
+              src="/nishiaizumiso/img/trophy.webp"
+              alt=""
+              width={293}
+              height={1500}
+              className="h-28 sm:h-32 w-auto shrink-0"
+            />
+            <span className="min-w-0 flex-1">
+              <span className="block text-sm sm:text-lg font-bold">福島のうまいもんNo.1決定戦</span>
+              <span className="block text-3xl sm:text-5xl font-black leading-tight text-[#e8a733]">二連覇</span>
+              <span className="mt-1 block text-base sm:text-xl font-bold">西会津味噌ラーメンとは</span>
+            </span>
+            <span aria-hidden="true" className="shrink-0 text-2xl sm:text-3xl">
+              →
+            </span>
+          </a>
         </div>
       </section>
 

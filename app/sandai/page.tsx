@@ -72,7 +72,7 @@ export default function SandaiPage() {
             <div className="order-1 lg:order-2">
               <h2 className="text-3xl font-bold text-stone-800 mb-6">厳選素材を生かしたスープ</h2>
               <p className="text-stone-600 text-lg leading-relaxed mb-6">
-                当店では鶏ガラ、豚骨、丸鶏、チャーシューをじっくりと煮込んだ濁りの少ない上湯スープを作成しております。
+                当店のスープは自社工場で炊いています。丸鶏、鶏ガラ、豚げんこつをじっくりと煮込んだ、濁りの少ない上湯スープです。
               </p>
               <p className="text-stone-600 text-lg leading-relaxed">
                 このベーススープに喜多方ラーメンには煮干し、山塩ラーメンには生姜・ネギ、味噌ラーメンにはにんにくを加えそれぞれのラーメンに適したスープを調合、是非深い味わいの三大ラーメンスープをお楽しみ下さい。

@@ -93,7 +93,7 @@ export default function SandaiPage() {
                 Amazonにてチャーシューの販売をさせて頂いております。
               </p>
               <p className="text-stone-600 text-lg leading-relaxed mb-6">
-                販売開始三ヶ月でAmazonの売上ベストセラー1位を記録。現在も「Amazonで最も売れているチャーシュー」として多くのリピーター様にご利用を頂いています。
+                販売開始三ヶ月でAmazonの売上ベストセラー1位を記録。多くのリピーター様にご利用を頂いています。
               </p>
               <p className="text-stone-600 text-lg leading-relaxed">
                 徹底した材料の品質管理と温度管理が生み出す柔らかくジューシーなチャーシューを是非ご賞味下さい。

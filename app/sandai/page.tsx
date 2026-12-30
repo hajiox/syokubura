@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "会津三大ラーメン | 会津食のブランド館",
     description:
-      "喜多方・山塩・味噌の会津三大ラーメンが一度に味わえるのは当店だけ！伝統の味と手作りチャーシューをお楽しみください。",
+      "喜多方・山塩・味噌の会津三大ラーメンを、一つの店で味わえます。伝統の味と手作りチャーシューをお楽しみください。",
   },
 }
 
@@ -155,7 +155,7 @@ export default function SandaiPage() {
                 </div>
                 <h3 className="text-2xl font-bold text-stone-800 mb-4 text-center">会津山塩ラーメン</h3>
                 <p className="text-stone-600 text-sm leading-relaxed">
-                  裏磐梯北塩原村で採れる希少な会津山塩を使った逸品。グリーンタフと呼ばれる太古の地層から湧き出る温泉水から作られる塩はミネラルが豊富でマイルドな味わい。海の塩とは違う山塩独特の旨味を是非ご堪能下さい。
+                  会津山塩は、北塩原村大塩の温泉水を煮詰めて作る塩です。製造元の会津山塩企業組合によると、温泉水100リットルから採れる塩は約1キロ。まろやかな塩味の澄んだスープを、是非ご堪能下さい。
                 </p>
               </CardContent>
             </Card>
@@ -197,7 +197,7 @@ export default function SandaiPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-stone-800 mb-6">
-              会津三大ラーメンが1店で味わえるのは当店だけ！
+              会津三大ラーメンを、<span className="inline-block">この1店で。</span>
             </h2>
             <p className="text-xl text-stone-600">会津自慢の三大ラーメンを是非ご賞味下さい！</p>
           </div>

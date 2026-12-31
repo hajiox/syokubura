@@ -1,6 +1,9 @@
 import type { Metadata } from "next"
 import ContactPageClient from "./ContactPageClient"
 
+// 期限を過ぎた営業案内が残らないよう、1時間ごとに作り直す
+export const revalidate = 3600
+
 export const metadata: Metadata = {
   title: "お問い合わせ",
   description:

@@ -1,13 +1,18 @@
 import { Header } from "@/components/header"
+import { HolidayNotice } from "@/components/holiday-notice"
 import { Footer } from "@/components/footer"
 import Link from "next/link"
 import { HeroCarousel } from "@/components/hero-carousel"
 import Image from "next/image"
 
+// 期限を過ぎた営業案内が残らないよう、1時間ごとに作り直す
+export const revalidate = 3600
+
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-stone-50">
       <Header />
+      <HolidayNotice />
 
       <HeroCarousel />
 

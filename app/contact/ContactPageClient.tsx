@@ -1,6 +1,7 @@
 "use client"
 
 import { Header } from "@/components/header"
+import { HolidayNotice } from "@/components/holiday-notice"
 import { Footer } from "@/components/footer"
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
@@ -21,6 +22,7 @@ export default function ContactPageClient() {
   return (
     <div className="min-h-screen bg-stone-50">
       <Header />
+      <HolidayNotice />
 
       <div className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

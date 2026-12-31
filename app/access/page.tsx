@@ -1,7 +1,11 @@
 import type { Metadata } from "next"
 import { Header } from "@/components/header"
+import { HolidayNotice } from "@/components/holiday-notice"
 import { Footer } from "@/components/footer"
 import Image from "next/image"
+
+// 期限を過ぎた営業案内が残らないよう、1時間ごとに作り直す
+export const revalidate = 3600
 
 export const metadata: Metadata = {
   title: "アクセス",
@@ -18,6 +22,7 @@ export default function AccessPage() {
   return (
     <div className="min-h-screen bg-stone-50">
       <Header />
+      <HolidayNotice />
 
       <div className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -149,7 +149,7 @@ export default function ContactPageClient() {
                         <p className="text-stone-600">
                           道の駅あいづ 湯川・会津坂下
                           <br />
-                          福島県河沼郡会津坂下町大字片門字太子堂丁73-1
+                          福島県河沼郡湯川村大字佐野目字五丁ノ目78-1
                         </p>
                       </div>
                     </div>
